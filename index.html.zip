@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="tk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌎 Dünýä Ýurtlary - Maglumat Merkezi</title>
+    <style>
+        /* CSS Stilleri */
+        :root {
+            --primary-color: #007bff; /* Esasy Gögi Reňk */
+            --secondary-color: #6c757d;
+            --background-color: #f8f9fa; /* Açyk Fon */
+            --text-color: #343a40;
+            --card-background: #ffffff;
+            --shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Header (Başlyk) Stili */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        /* Konteýner (Gabyk) Stili */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Ýurt Kartasy Stili */
+        .country-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .country-card {
+            background-color: var(--card-background);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .country-card:hover {
+            transform: translateY(-5px); /* Üstüne gelende ýokary galýar */
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .card-header {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 1.5em;
+        }
+
+        .card-body {
+            padding: 20px;
+        }
+
+        .card-body p {
+            margin: 5px 0;
+        }
+
+        .card-body strong {
+            color: var(--primary-color);
+        }
+
+        /* Responsivlik (Kiçi ekranlar üçin) */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+            .container {
+                margin: 20px auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🌎 Dünýä Ýurtlary we Medeniýetleri</h1>
+        <p>Esasy geografiýa we demografik maglumatlar</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="country-grid">
+            
+            <div class="country-card">
+                <div class="card-header">🇹🇲 Türkmenistan</div>
+                <div class="card-body">
+                    <p><strong>Paýtagty:</strong> Aşgabat</p>
+                    <p><strong>Kontinenti:</strong> Aziýa (Merkezi Aziýa)</p>
+                    <p><strong>Ilaty:</strong> Takmynan 6.5 million</p>
+                    <p><strong>Esasy Dili:</strong> Türkmen dili</p>
+                    <p><strong>Meşhurlygy:</strong> Garagum çägeligi, Derweze (Tüýnük), Ak Mermerli Şäher.</p>
+                </div>
+            </div>
+
+            <div class="country-card">
+                <div class="card-header">🇯🇵 Ýaponiýa</div>
+                <div class="card-body">
+                    <p><strong>Paýtagty:</strong> Tokio</p>
+                    <p><strong>Kontinenti:</strong> Aziýa (Gündogar Aziýa)</p>
+                    <p><strong>Ilaty:</strong> Takmynan 125 million</p>
+                    <p><strong>Esasy Dili:</strong> Ýapon dili</p>
+                    <p><strong>Meşhurlygy:</strong> Fuji Dagy, Anime we Manga, Ylmy-tehniki ösüşi.</p>
+                </div>
+            </div>
+
+            <div class="country-card">
+                <div class="card-header">🇧🇷 Braziliýa</div>
+                <div class="card-body">
+                    <p><strong>Paýtagty:</strong> Braziliýa</p>
+                    <p><strong>Kontinenti:</strong> Günorta Amerika</p>
+                    <p><strong>Ilaty:</strong> Takmynan 214 million</p>
+                    <p><strong>Esasy Dili:</strong> Portugal dili</p>
+                    <p><strong>Meşhurlygy:</strong> Amazon tokaýy, Karnawal, Futbol medeniýeti.</p>
+                </div>
+            </div>
+            
+            <div class="country-card">
+                <div class="card-header">🇩🇪 Germaniýa</div>
+                <div class="card-body">
+                    <p><strong>Paýtagty:</strong> Berlin</p>
+                    <p><strong>Kontinenti:</strong> Ýewropa</p>
+                    <p><strong>Ilaty:</strong> Takmynan 84 million</p>
+                    <p><strong>Esasy Dili:</strong> Nemes dili</p>
+                    <p><strong>Meşhurlygy:</strong> Awto-senagat, Taryhy ýadygärlikler, Bierfest (Oktoberfest).</p>
+                </div>
+            </div>
+
+        </div> 
+        </div> 
+    </body>
+</html>
